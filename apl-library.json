@@ -1,0 +1,20 @@
+{
+  "name": "percy",
+  "package": "percy",
+  "version": "1.0.0",
+  "title": "مكتبة percy للغة APL",
+  "description": "مكتبة percy للغة APL. كلمات عربية للغة APL تلف حزمة percy.",
+  "entry": "percy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "percy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "percy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-percy"
+}
